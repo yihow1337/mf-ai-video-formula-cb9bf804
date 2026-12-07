@@ -1,0 +1,9 @@
+FREEZE 5 strings, turn 3 dials. CHAIN MJ v7>Kling 2.5 i2v>ElevenLabs>Suno v5>Resolve.
+FROZEN C="small orange tabby, big green eyes, blue knitted scarf" S="Pixar 3D, gentle rain, soft warm key" N="flicker, text, drift" SEED=70413 REF=milo.png
+TEMPLATE C+S+"ACTION {a}. LIGHT {l}. CAM {m}, one move only."+N --ar 9:16 --seed SEED --oref REF --ow 100
+STEPS 1 MJ C+S --seed SEED -> 4-pose sheet REF; never re-roll. 2 Template still per scene. 3 Still->Kling i2v: 5s, 1080x1920, 24fps, creativity 0.35.
+S1 a=walks alone, lantern dark l=blue dusk m=slow dolly left
+S2 a=lantern blooms gold, rain becomes sparkles l=gold on face m=slow push in
+S3 a=holds lantern up, friends share one umbrella l=gold canopy m=slow pull back
+SOUND 1 ElevenLabs ID/character (stab 45 sim 90), all takes one session. 3-layer bed: rain -24 LUFS all scenes, spot FX -18, meow -12. Suno piano cue Am 72bpm: S1 melody, S2 +bells, S3 full. Master -14.
+CARRY N+1 opens on N last frame + REF, cut on action; drift->rerun at ow 400.
